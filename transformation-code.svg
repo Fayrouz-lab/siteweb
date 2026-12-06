@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Fenêtre de code avec une étincelle d'IA">
+  <rect width="400" height="240" fill="#d7f0ec"/>
+  <g transform="translate(50 36)">
+    <rect width="300" height="168" rx="12" fill="#0f2f33"/>
+    <rect width="300" height="28" rx="12" fill="#1f8a7e"/><rect y="14" width="300" height="14" fill="#1f8a7e"/>
+    <circle cx="18" cy="14" r="5" fill="#fff" fill-opacity=".8"/><circle cx="36" cy="14" r="5" fill="#fff" fill-opacity=".6"/><circle cx="54" cy="14" r="5" fill="#fff" fill-opacity=".4"/>
+    <g font-family="Consolas, monospace" font-size="15">
+      <text x="20" y="62" fill="#7fd6cb">&lt;section&gt;</text>
+      <text x="40" y="86" fill="#ffb703">&lt;h2&gt;<tspan fill="#fff">Bonjour</tspan>&lt;/h2&gt;</text>
+      <text x="40" y="110" fill="#ffb703">&lt;p&gt;<tspan fill="#fff">généré par l'IA…</tspan></text>
+      <text x="20" y="134" fill="#7fd6cb">&lt;/section&gt;</text>
+      <rect x="20" y="144" width="10" height="16" fill="#fff"><animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+    </g>
+  </g>
+  <g transform="translate(340 42)" fill="#ffb703"><path d="M0 -22l6 16 16 6-16 6-6 16-6-16-16-6 16-6z"><animateTransform attributeName="transform" type="rotate" values="0;90;0" dur="4s" repeatCount="indefinite"/></path></g>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Un agent vocal virtuel avec des ondes sonores">
+  <rect width="400" height="240" fill="#fdecee"/>
+  <g transform="translate(60 50)">
+    <path d="M10 70a60 60 0 0 1 120 0" fill="none" stroke="#c8323f" stroke-width="10" stroke-linecap="round"/>
+    <rect x="-4" y="62" width="22" height="46" rx="10" fill="#c8323f"/>
+    <rect x="122" y="62" width="22" height="46" rx="10" fill="#c8323f"/>
+    <path d="M133 106c0 30-30 34-60 34" fill="none" stroke="#c8323f" stroke-width="6" stroke-linecap="round"/>
+    <circle cx="70" cy="140" r="8" fill="#8f1f2b"/>
+  </g>
+  <g fill="none" stroke="#c8323f" stroke-width="5" stroke-linecap="round">
+    <path d="M235 120v0"/>
+    <path d="M230 105v30"><animate attributeName="d" values="M230 105v30;M230 90v60;M230 105v30" dur="1.2s" repeatCount="indefinite"/></path>
+    <path d="M250 85v70"><animate attributeName="d" values="M250 85v70;M250 110v20;M250 85v70" dur="1.2s" repeatCount="indefinite"/></path>
+    <path d="M270 100v40"><animate attributeName="d" values="M270 100v40;M270 80v80;M270 100v40" dur="1.2s" begin=".2s" repeatCount="indefinite"/></path>
+    <path d="M290 95v50"><animate attributeName="d" values="M290 95v50;M290 112v16;M290 95v50" dur="1.2s" begin=".4s" repeatCount="indefinite"/></path>
+    <path d="M310 105v30"><animate attributeName="d" values="M310 105v30;M310 85v70;M310 105v30" dur="1.2s" begin=".1s" repeatCount="indefinite"/></path>
+    <path d="M330 115v10"/>
+  </g>
+  <text x="280" y="200" font-family="Georgia, serif" font-size="18" text-anchor="middle" fill="#8f1f2b">Agent virtuel</text>
+</svg>

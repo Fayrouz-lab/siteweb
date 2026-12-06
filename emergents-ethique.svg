@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 240" role="img" aria-label="Balance de la justice et circuits électroniques">
+  <rect width="400" height="240" fill="#1d1a3f"/>
+  <g stroke="#ffb703" stroke-width="5" stroke-linecap="round" fill="none">
+    <path d="M200 50v140"/><path d="M150 196h100"/>
+    <g><animateTransform attributeName="transform" type="rotate" values="-4 200 60;4 200 60;-4 200 60" dur="5s" repeatCount="indefinite"/>
+      <path d="M110 66h180"/>
+      <path d="M125 66l-30 62h60z"/><path d="M275 66l-30 62h60z"/>
+    </g>
+  </g>
+  <circle cx="200" cy="50" r="9" fill="#ffb703"/>
+  <g stroke="#8d7bff" stroke-width="2" fill="#8d7bff" opacity=".8"><path d="M30 190h50l15-20h40" fill="none"/><circle cx="30" cy="190" r="4"/><circle cx="135" cy="170" r="4"/><path d="M370 190h-50l-15-20h-40" fill="none"/><circle cx="370" cy="190" r="4"/><circle cx="265" cy="170" r="4"/></g>
+</svg>
